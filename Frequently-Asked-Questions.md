@@ -6,3 +6,6 @@ There are a couple of ways to get in touch with a maintainer. First, if you are 
 
 # Something looks wrong in one of the terms. Is it just me?
 Probably not! Our content is curated by community members. We are all human and typos are not uncommon. If something looks wrong, please flag an issue so we can improve the quality of the content on the site. If you see a lot of issues, consider reaching out to maintainer and becoming part of the content curation team!
+
+# My question isn't here! What should I do?
+Reach out! Contact info is at the top of this page.
