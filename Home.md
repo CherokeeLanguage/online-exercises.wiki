@@ -2,7 +2,7 @@ Welcome to the Cherokee Language Exercises wiki!
 
 # What is Cherokee Language Exercises?
 
-Cherokee Language Exercises is a free, online learning platform for the Cherokee language. We are a volunteer-run project, promising to be free for everyone forever. You can access the tool online at [cherokeelanguage.github.io/online-exercises](cherokeelanguage.github.io/online-exercises).
+Cherokee Language Exercises is a free, online learning platform for the Cherokee language. We are a volunteer-run project, promising to be free for everyone forever. You can access the tool online at [https://cherokeelanguage.github.io/online-exercises](https://cherokeelanguage.github.io/online-exercises/#).
 
 # What can I do on Cherokee Language Exercises?
 
