@@ -13,8 +13,8 @@ You can work through collections of vocabulary with custom daily lessons. Pick a
 ### Flashcards exercise
 
 If you do your lesson with flashcards, you will see terms one at a time, starting with Cherokee by default. You then speak the translation yourself. You are not being recorded, but speaking aloud really improves learning outcomes! You can then click the card, or press "Enter" or the spacebar to flip the card. You will then hear the audio for the other side of the card. You can use the buttons at the bottom to mark if you answered correctly or incorrectly. You can also use the keyboard instead of the mouse (instructions are in the app).
+> ![Bildschirmfoto 2023-06-17 um 1 04 22 PM](https://github.com/CherokeeLanguage/online-exercises/assets/5622360/ecef0be6-4138-4f88-9b6c-69f62b906726)
 
-> ![Bildschirmfoto 2023-05-13 um 2 19 48 PM](https://github.com/CherokeeLanguage/online-exercises/assets/5622360/efe01e56-642e-4b2b-a003-d1878e53ab68)  
 > *Screenshot of the flashcards exercise*
 
 ### Similar terms exercise
